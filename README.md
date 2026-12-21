@@ -182,5 +182,5 @@
     </a>
   </p>
   <br />
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:133B5C,55:0E2A47,100:0D1117&height=110&section=footer&text=Built%20with%20structural%20precision.&fontSize=15&fontColor=8B949E&fontAlignY=68&animation=fadeIn" alt="Footer Wave" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:133B5C,55:0E2A47,100:0D1117&height=150&section=footer&text=Built%20with%20structural%20precision.&fontSize=26&fontColor=FFFFFF&fontAlignY=68&animation=fadeIn" alt="Footer Wave" width="100%" />
 </div>
