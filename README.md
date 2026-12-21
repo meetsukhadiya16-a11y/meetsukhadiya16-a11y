@@ -153,7 +153,7 @@
 <br />
 
 <p align="center">
-  <img height="172" src="https://github-readme-stats.vercel.app/api?username=meetsukhadiya16-a11y&show_icons=true&count_private=true&include_all_commits=true&number_format=long&custom_title=All-Time%20GitHub%20Stats&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=00F5D4&text_color=E6EDF3&ring_color=38BDF8&border_radius=12" alt="Mit Sukhadiya GitHub Stats" />
+  <img height="172" src="https://github-readme-stats.vercel.app/api?username=meetsukhadiya16-a11y&show_icons=true&include_all_commits=true&number_format=long&custom_title=All-Time%20GitHub%20Stats&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=00F5D4&text_color=E6EDF3&ring_color=38BDF8&border_radius=12" alt="Mit Sukhadiya GitHub Stats" />
   <img height="172" src="https://streak-stats.demolab.com/?user=meetsukhadiya16-a11y&hide_border=true&background=0D1117&stroke=1E3A5F&ring=00F5D4&fire=38BDF8&currStreakNum=E6EDF3&sideNums=E6EDF3&currStreakLabel=00F5D4&sideLabels=8B949E&dates=8B949E&border_radius=12" alt="Mit Sukhadiya Contribution Streak" />
 </p>
 
