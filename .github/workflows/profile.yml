@@ -1,0 +1,42 @@
+name: Update profile cards
+
+# Uses only the built-in GITHUB_TOKEN, which can write to this repo alone.
+# No personal access token is needed, so your private repos are never opened.
+
+on:
+  schedule:
+    - cron: "30 18 * * *" # every day around midnight IST
+  workflow_dispatch: # "Run workflow" button in the Actions tab
+  push:
+    branches: [main]
+    paths: [".github/workflows/profile.yml"]
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Streak card
+        uses: DenverCoder1/github-readme-streak-stats@v1
+        with:
+          options: user=${{ github.repository_owner }}&card_width=846&border_radius=14&hide_border=true&background=0E2A47&stroke=2F5F93&ring=F2B134&fire=F2B134&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=F2B134&sideLabels=DCEBFA&dates=A9CAEC
+          path: assets/streak.svg
+
+      - name: Contribution snake
+        uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            assets/snake.svg?palette=github-light&color_snake=#D98E04&color_dots=#EBEDF0,#BCD4EE,#7FAEDC,#3F7FC0,#14467E
+            assets/snake-dark.svg?palette=github-dark&color_snake=#F2B134&color_dots=#161B22,#123A63,#1C5A94,#3D86C9,#8CC4F2
+
+      - name: Save the new images
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets
+          git diff --cached --quiet || (git commit -m "Update profile cards" && git push)
